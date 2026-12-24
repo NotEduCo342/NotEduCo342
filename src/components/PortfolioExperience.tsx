@@ -257,7 +257,15 @@ export function PortfolioExperience() {
     (day: string) => {
       const state = eclipseStateRef.current;
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-      if (state.lastDay === day || reduce.matches || document.hidden) return;
+      if (reduce.matches || document.hidden) return;
+      let storedDay = state.lastDay;
+      try {
+        storedDay = sessionStorage.getItem(DATE_KEY) ?? storedDay;
+      } catch {}
+      if (storedDay === day) {
+        state.lastDay = storedDay;
+        return;
+      }
       state.lastDay = day;
       try {
         sessionStorage.setItem(DATE_KEY, day);
@@ -377,9 +385,6 @@ export function PortfolioExperience() {
 
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
     const state = eclipseStateRef.current;
-    try {
-      state.lastDay = sessionStorage.getItem(DATE_KEY);
-    } catch {}
 
     // The hands reach in as the pointer approaches the centre, then relax.
     const reach = (event: PointerEvent) => {

@@ -23,6 +23,13 @@ const TEHRAN_YEAR = new Intl.DateTimeFormat("en-GB", {
   year: "numeric",
 });
 
+const TEHRAN_DAY = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "Asia/Tehran",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+});
+
 export function PortfolioFooter({
   signatureRef,
   onPlayEclipse,
@@ -40,7 +47,7 @@ export function PortfolioFooter({
       setDateTime(now.toISOString());
       setYear(TEHRAN_YEAR.format(now));
       if (formatted.startsWith("03:42:") && !document.hidden) {
-        onTehran342(now.toISOString().slice(0, 10));
+        onTehran342(TEHRAN_DAY.format(now));
       }
     }
 

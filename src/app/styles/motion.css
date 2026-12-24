@@ -51,7 +51,7 @@ button:focus-visible{outline:1px dashed #bbb;outline-offset:3px}
 .star:where(:hover,:focus-visible,[aria-pressed=true]):before{transform:scale(1.8)}
 @keyframes glow{0%,100%{opacity:.65;scale:.77}45%{opacity:1;scale:1.04}}
 #member{display:flex;flex-direction:column;justify-content:center;min-height:5.1rem;align-items:center;font-size:clamp(1.45rem,2.1vw,2rem);font-style:italic;line-height:1.25}
-#member small{font:normal 1.1rem Ink,Georgia,serif;color:#b9b8b7}
+#member small{font:normal 1.1rem var(--font-ink),Georgia,serif;color:#b9b8b7}
 .studio h2{margin-block:2svh}
 #tehran{min-height:44px}
 #tehran:hover{color:white}

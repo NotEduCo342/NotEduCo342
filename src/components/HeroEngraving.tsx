@@ -67,10 +67,10 @@ export function HeroEngraving({ headerRef, markRef }: HeroEngravingProps) {
         >
           <defs>
             <clipPath id="wrist-right">
-              <path d="M1142 456 H1672 V941 H1200 V760 H1038 V562 L1092 581 L1123 557 L1142 555 Z" />
+              <path d="M1106 456 H1672 V941 H1046 V553 L1081 563 L1106 535 Z" />
             </clipPath>
             <clipPath id="tip-right">
-              <path d="M1046 510 H1110 L1140 565 L1110 600 L1046 547 Z" />
+              <path d="M1046 510 H1108 V537 L1083 565 L1046 554 Z" />
             </clipPath>
           </defs>
           <g className="reach">

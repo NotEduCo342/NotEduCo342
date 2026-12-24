@@ -5,7 +5,7 @@
 .upper .reach{transform-origin:13% 8%;transform:translate(calc(6px * var(--pull,0)),0) rotate(calc(.85deg * var(--pull,0)))}
 .lower .reach{transform-origin:89% 78%;transform:translate(calc(-3px * var(--pull,0)),0) rotate(calc(.58deg * var(--pull,0)))}
 .upper .digit{transform-origin:30.6% 23.2%;transform:rotate(calc(-2.1deg * var(--pull,0)))}
-.lower .digit{transform-origin:66.2% 60%;transform:rotate(calc(.9deg * var(--pull,0)))}
+.lower .digit{transform-origin:65.4% 58.4%;transform:rotate(calc(.9deg * var(--pull,0)))}
 .palm{animation:drift 10s ease-in-out infinite alternate}
 .lower{animation-duration:12.5s;animation-delay:-4s}
 @keyframes drift{from{translate:-.14% -.23%}to{translate:.14% .23%}}

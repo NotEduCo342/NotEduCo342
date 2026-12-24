@@ -17,7 +17,7 @@ header{height:100vh;height:100svh;position:relative;overflow:hidden}
 @media(max-aspect-ratio:6/5){
  .engraving .centre{width:min(172vw,133svh);top:48%}
  .engraving .upper{width:min(178vw,140svh);left:-6vw;top:3%;transform:none}
- .engraving .lower{width:min(174vw,138svh);left:auto;top:auto;bottom:5%;right:-7vw;transform:translateY(17%)}
+ .engraving .lower{width:min(174vw,138svh);left:auto;top:auto;bottom:5%;right:-18vw;transform:translateY(17%)}
  .strand{height:12svh;bottom:3%}
 }
 .strand:focus-visible{opacity:1}
